@@ -496,6 +496,7 @@ a:focus-visible,
   .terms > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .terms dt { padding-top: 0; }
   .price-now { font-size: 1.75rem; }
+  .eyebrow { font-size: 10.5px; letter-spacing: 0.15em; }
   .panel { border-left-width: 2px; padding: 16px 14px; }
   .wordmark { font-size: 11px; }
 }
